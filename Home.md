@@ -12,5 +12,5 @@ you will see lots of:
   <body/>
  <head/>
 <html/>
-    //aka html code
 ```
+aka html
